@@ -9,8 +9,8 @@ This package include minimalists ROS 2 code to demonstrate important ROS 2 conce
 
 ## Prerequisites
 
-- ROS 2 installed
-- Pyton 3
+- ROS 2 must be installed
+- Python 3
 - Created a ROS 2 workspace (`ros2_ws`)
 
 ## Author
